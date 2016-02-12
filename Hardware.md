@@ -13,5 +13,6 @@ Sparkfun
 * [Raspberry Pi GPIO Ribbon Cable - 40-pin, 6" (RPi2, B+) (CAB-13028)](https://www.sparkfun.com/products/13028)
 
 Amazon
-* [Nano-Sized USB WiFi Adapter](http://smile.amazon.com/gp/product/B003MTTJOY?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00)
-* [8 GB microSD Card](http://smile.amazon.com/gp/product/B00DYQYLQQ?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00)
+* [Nano-Sized USB WiFi Adapter](http://smile.amazon.com/gp/product/B003MTTJOY)
+* [8 GB microSD Card](http://smile.amazon.com/gp/product/B00DYQYLQQ)
+* [125kHz RFID Keychain Fobs](http://smile.amazon.com/gp/product/B00H1HGPH2)
